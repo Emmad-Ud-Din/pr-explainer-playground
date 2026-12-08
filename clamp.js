@@ -11,5 +11,5 @@ function clamp(value, min, max) {
   }
   return Math.min(Math.max(value, min), max);
 }
-
+//second commit to see if another review is added
 module.exports = clamp;
